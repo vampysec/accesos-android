@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Accesos Android</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top, #312e81 0, #111827 48%, #030712 100%); color: #f9fafb; }
+    main { width: min(760px, 100%); margin: 0 auto; padding: 28px 18px 40px; }
+    header { text-align: center; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: clamp(2rem, 9vw, 3.4rem); letter-spacing: .04em; }
+    header p { color: #cbd5e1; line-height: 1.5; }
+    h2 { margin: 28px 0 12px; font-size: 1.05rem; color: #c4b5fd; text-transform: uppercase; letter-spacing: .12em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    a { display: flex; min-height: 76px; align-items: center; justify-content: center; padding: 16px 12px; border: 1px solid rgba(255,255,255,.16); border-radius: 18px; background: rgba(255,255,255,.09); color: inherit; font-weight: 750; text-align: center; text-decoration: none; box-shadow: 0 12px 30px rgba(0,0,0,.22); }
+    a:active { transform: scale(.98); background: rgba(167,139,250,.32); }
+    .note { margin-top: 28px; padding: 16px; border-radius: 16px; background: rgba(0,0,0,.28); color: #cbd5e1; line-height: 1.55; }
+    footer { margin-top: 22px; text-align: center; color: #94a3b8; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Accesos Android</h1>
+      <p>Accesos rápidos a Ajustes y aplicaciones de fábrica de Android.</p>
+    </header>
+
+    <h2>Ajustes</h2>
+    <section class="grid" aria-label="Accesos a ajustes">
+      <a href="intent:#Intent;action=android.settings.SETTINGS;end">⚙️ Ajustes</a>
+      <a href="intent:#Intent;action=android.settings.WIFI_SETTINGS;end">📶 Wi-Fi</a>
+      <a href="intent:#Intent;action=android.settings.BLUETOOTH_SETTINGS;end">🔵 Bluetooth</a>
+      <a href="intent:#Intent;action=android.settings.APPLICATION_SETTINGS;end">📱 Aplicaciones</a>
+      <a href="intent:#Intent;action=android.settings.DISPLAY_SETTINGS;end">🖥️ Pantalla</a>
+      <a href="intent:#Intent;action=android.settings.SOUND_SETTINGS;end">🔊 Sonido</a>
+      <a href="intent:#Intent;action=android.settings.INTERNAL_STORAGE_SETTINGS;end">💾 Almacenamiento</a>
+      <a href="intent:#Intent;action=android.settings.BATTERY_SAVER_SETTINGS;end">🔋 Batería</a>
+      <a href="intent:#Intent;action=android.settings.DATE_SETTINGS;end">🕒 Fecha y hora</a>
+      <a href="intent:#Intent;action=android.settings.LOCALE_SETTINGS;end">🌐 Idioma</a>
+    </section>
+
+    <h2>Aplicaciones</h2>
+    <section class="grid" aria-label="Accesos a aplicaciones">
+      <a href="https://duckduckgo.com/">🌐 Navegador</a>
+      <a href="intent:#Intent;action=android.intent.action.OPEN_DOCUMENT;category=android.intent.category.OPENABLE;type=*/*;end">📁 Archivos</a>
+      <a href="intent:#Intent;action=android.media.action.IMAGE_CAPTURE;end">📷 Cámara</a>
+      <a href="intent:#Intent;action=android.intent.action.VIEW;type=image/*;end">🖼️ Galería</a>
+      <a href="intent:#Intent;action=android.intent.action.DIAL;end">☎️ Teléfono</a>
+      <a href="sms:">💬 Mensajes</a>
+      <a href="intent:#Intent;action=android.intent.action.VIEW;data=content://contacts/people/;end">👤 Contactos</a>
+      <a href="intent:#Intent;action=android.intent.action.SET_ALARM;end">⏰ Reloj / alarma</a>
+      <a href="intent:#Intent;action=android.intent.action.VIEW_DOWNLOADS;end">⬇️ Descargas</a>
+    </section>
+
+    <p class="note">Si un botón no abre nada, el navegador o el fabricante está bloqueando ese acceso. Prueba desde Chrome o desliza dos veces desde arriba y toca el engrane de Ajustes rápidos.</p>
+    <footer>VampySec · Accesos Android</footer>
+  </main>
+</body>
+</html>
